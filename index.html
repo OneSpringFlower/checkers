@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkers</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon-final.svg">
+
+    <script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+</head>
+
+<body>
+    <main class="content">
+
+        <section class="game">
+
+            <player-panel class="player_2">
+                <div class="title">
+                    <p>Player 2</p>
+                </div>
+            </player-panel>
+
+            <game-board class="board">
+
+                <board-column>
+
+                    <board-cell class="light" data-col="1" data-row="1"></board-cell>
+                    <board-cell class="dark"  data-col="1" data-row="2"></board-cell>
+                    <board-cell class="light" data-col="1" data-row="3"></board-cell>
+                    <board-cell class="dark"  data-col="1" data-row="4"></board-cell>
+                    <board-cell class="light" data-col="1" data-row="5"></board-cell>
+                    <board-cell class="dark"  data-col="1" data-row="6"></board-cell>
+                    <board-cell class="light" data-col="1" data-row="7"></board-cell>
+                    <board-cell class="dark"  data-col="1" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="dark"  data-col="2" data-row="1"></board-cell>
+                    <board-cell class="light" data-col="2" data-row="2"></board-cell>
+                    <board-cell class="dark"  data-col="2" data-row="3"></board-cell>
+                    <board-cell class="light" data-col="2" data-row="4"></board-cell>
+                    <board-cell class="dark"  data-col="2" data-row="5"></board-cell>
+                    <board-cell class="light" data-col="2" data-row="6"></board-cell>
+                    <board-cell class="dark"  data-col="2" data-row="7"></board-cell>
+                    <board-cell class="light" data-col="2" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="light" data-col="3" data-row="1"></board-cell>
+                    <board-cell class="dark"  data-col="3" data-row="2"></board-cell>
+                    <board-cell class="light" data-col="3" data-row="3"></board-cell>
+                    <board-cell class="dark"  data-col="3" data-row="4"></board-cell>
+                    <board-cell class="light" data-col="3" data-row="5"></board-cell>
+                    <board-cell class="dark"  data-col="3" data-row="6"></board-cell>
+                    <board-cell class="light" data-col="3" data-row="7"></board-cell>
+                    <board-cell class="dark"  data-col="3" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="dark"  data-col="4" data-row="1"></board-cell>
+                    <board-cell class="light" data-col="4" data-row="2"></board-cell>
+                    <board-cell class="dark"  data-col="4" data-row="3"></board-cell>
+                    <board-cell class="light" data-col="4" data-row="4"></board-cell>
+                    <board-cell class="dark"  data-col="4" data-row="5"></board-cell>
+                    <board-cell class="light" data-col="4" data-row="6"></board-cell>
+                    <board-cell class="dark"  data-col="4" data-row="7"></board-cell>
+                    <board-cell class="light" data-col="4" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="light" data-col="5" data-row="1"></board-cell>
+                    <board-cell class="dark"  data-col="5" data-row="2"></board-cell>
+                    <board-cell class="light" data-col="5" data-row="3"></board-cell>
+                    <board-cell class="dark"  data-col="5" data-row="4"></board-cell>
+                    <board-cell class="light" data-col="5" data-row="5"></board-cell>
+                    <board-cell class="dark"  data-col="5" data-row="6"></board-cell>
+                    <board-cell class="light" data-col="5" data-row="7"></board-cell>
+                    <board-cell class="dark"  data-col="5" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="dark"  data-col="6" data-row="1"></board-cell>
+                    <board-cell class="light" data-col="6" data-row="2"></board-cell>
+                    <board-cell class="dark"  data-col="6" data-row="3"></board-cell>
+                    <board-cell class="light" data-col="6" data-row="4"></board-cell>
+                    <board-cell class="dark"  data-col="6" data-row="5"></board-cell>
+                    <board-cell class="light" data-col="6" data-row="6"></board-cell>
+                    <board-cell class="dark"  data-col="6" data-row="7"></board-cell>
+                    <board-cell class="light" data-col="6" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="light" data-col="7" data-row="1"></board-cell>
+                    <board-cell class="dark"  data-col="7" data-row="2"></board-cell>
+                    <board-cell class="light" data-col="7" data-row="3"></board-cell>
+                    <board-cell class="dark"  data-col="7" data-row="4"></board-cell>
+                    <board-cell class="light" data-col="7" data-row="5"></board-cell>
+
+                    <board-cell class="dark" data-col="7" data-row="6"></board-cell>
+
+                    <board-cell class="light" data-col="7" data-row="7"></board-cell>
+                    <board-cell class="dark"  data-col="7" data-row="8"></board-cell>
+
+                </board-column>
+
+                <board-column>
+
+                    <board-cell class="dark"  data-col="8" data-row="1"></board-cell>
+                    <board-cell class="light" data-col="8" data-row="2"></board-cell>
+                    <board-cell class="dark"  data-col="8" data-row="3"></board-cell>
+                    <board-cell class="light" data-col="8" data-row="4"></board-cell>
+                    <board-cell class="dark"  data-col="8" data-row="5"></board-cell>
+                    <board-cell class="light" data-col="8" data-row="6"></board-cell>
+                    <board-cell class="dark"  data-col="8" data-row="7"></board-cell>
+                    <board-cell class="light" data-col="8" data-row="8"></board-cell>
+
+                </board-column>
+
+            </game-board>
+
+            <player-panel class="player_1">
+                <div class="title">
+                    <p>Me</p>
+                </div>
+            </player-panel>
+
+        </section>
+
+        <aside class="lobby">
+            <div class="lobby_interaction">
+                <button class="join_button">
+                    <p>Join lobby</p>
+                </button>
+
+                <!-- <div class="input_section">
+                    <form class="lobby_form">
+                        <input
+                            type="number"
+                            maxlength="3"
+                            id="lobby_field"
+                            placeholder="Code">
+                    </form>
+
+                    <button class="confirm" type = "button">✓</button>
+                </div> !-->
+                
+            </div>
+
+            <p id="lobby_info"></p>
+        </aside>
+
+    </main>
+
+    <div class = "win-alert"> You won! </div>
+    <div class = "defeat-alert">You lost... </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
