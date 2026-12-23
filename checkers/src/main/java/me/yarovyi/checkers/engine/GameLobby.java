@@ -1,4 +1,4 @@
-package com.yarovyi.checkers.engine;
+package me.yarovyi.checkers.engine;
 
 public class GameLobby {
     public GameEngine gameEngine;

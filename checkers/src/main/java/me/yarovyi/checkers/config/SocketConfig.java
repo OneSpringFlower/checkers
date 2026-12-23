@@ -1,4 +1,4 @@
-package com.yarovyi.checkers.config;
+package me.yarovyi.checkers.config;
 
 
 import org.springframework.context.annotation.Configuration;

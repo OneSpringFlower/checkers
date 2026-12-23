@@ -1,5 +1,5 @@
-package com.yarovyi.checkers.dto;
-import com.yarovyi.checkers.engine.Winner;
+package me.yarovyi.checkers.dto;
+import me.yarovyi.checkers.engine.Winner;
 
 public class GameResponse {
     public boolean success;

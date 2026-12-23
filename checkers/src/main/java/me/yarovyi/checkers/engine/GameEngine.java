@@ -1,7 +1,7 @@
-package com.yarovyi.checkers.engine;
+package me.yarovyi.checkers.engine;
 
-import com.yarovyi.checkers.dto.GameResponse;
-import com.yarovyi.checkers.dto.MoveRequest;
+import me.yarovyi.checkers.dto.GameResponse;
+import me.yarovyi.checkers.dto.MoveRequest;
 
 public class GameEngine {
     int[][] board = {{0, 2, 0, 2, 0, 2, 0, 2},

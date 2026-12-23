@@ -1,12 +1,12 @@
-package com.yarovyi.checkers.service;
+package me.yarovyi.checkers.service;
 
 import org.springframework.stereotype.Service;
 
-import com.yarovyi.checkers.dto.GameResponse;
-import com.yarovyi.checkers.dto.LobbyResponse;
-import com.yarovyi.checkers.dto.MoveRequest;
-import com.yarovyi.checkers.engine.GameEngine;
-import com.yarovyi.checkers.engine.GameLobby;
+import me.yarovyi.checkers.dto.GameResponse;
+import me.yarovyi.checkers.dto.LobbyResponse;
+import me.yarovyi.checkers.dto.MoveRequest;
+import me.yarovyi.checkers.engine.GameEngine;
+import me.yarovyi.checkers.engine.GameLobby;
 
 import java.util.ArrayList;
 import java.util.HashMap;

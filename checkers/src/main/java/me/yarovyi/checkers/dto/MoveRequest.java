@@ -1,4 +1,4 @@
-package com.yarovyi.checkers.dto;
+package me.yarovyi.checkers.dto;
 
 public class MoveRequest {
     public int fromRow;

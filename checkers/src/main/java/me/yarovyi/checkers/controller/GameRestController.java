@@ -1,9 +1,9 @@
-package com.yarovyi.checkers.controller;
+package me.yarovyi.checkers.controller;
 
 import org.springframework.web.bind.annotation.*;
 
-import com.yarovyi.checkers.dto.LobbyResponse;
-import com.yarovyi.checkers.service.LobbyService;
+import me.yarovyi.checkers.dto.LobbyResponse;
+import me.yarovyi.checkers.service.LobbyService;
 
 @CrossOrigin(origins = "*")
 @RestController
