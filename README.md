@@ -7,7 +7,9 @@ The project focused on two primary challenges:
 - Designing a server-authoritative game engine in Java
 - Implementing real-time communication using Spring Boot, REST, WebSocket, and STOMP
 
-Screenshots will be added here.
+### Screenshots
+![Board at the start of a game](images/static.png)
+![A game in progress](images/played-game.png)
 
 ## Features
 
@@ -99,7 +101,7 @@ Moves are validated by the backend before the board state is updated. If a captu
 
 The application is based on English draughts, also known as American checkers:
 
-- Pieces move diagonally on dark squares.
+- (Changed) Pieces move diagonally on _light_ squares.
 - Regular pieces move and capture forward.
 - Captures are mandatory.
 - A piece reaching the opposite end of the board becomes a king.
