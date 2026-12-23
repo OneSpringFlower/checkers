@@ -8,7 +8,7 @@ The project focused on two primary challenges:
 - Implementing real-time communication using Spring Boot, REST, WebSocket, and STOMP
 
 ### Screenshots
-<img src="images/static.png" alt="Board at the start of a game" width="49%">
+<img src="images/static.png" alt="Board at the start of a game" width="100%">
 <img src="images/played-game.png" alt="Game won, with kings on the board" width="49%">
 
 ## Features
